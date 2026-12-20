@@ -114,6 +114,7 @@
 ## PHASE 01 — Rust Fundamentals
  
 প্রথমে Rust-এর Basic Syntax এবং Programming Structure বুঝতে হবে।
+https://github.com/Robinishear/Rust-Programming-Language-Complete-Learning-Roadmap/tree/phase-01-rust-fundamentals/variables_mutability
  
 ### Step 01 — Variables & Mutability
  
