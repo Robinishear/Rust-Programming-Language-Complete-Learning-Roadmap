@@ -6565,21 +6565,4 @@ Database Integration-এর জন্য।
  
 ---
  
-## 📝 Review Notes — কী কী যোগ হয়েছে
- 
-মূল রোডম্যাপের সব লেখা অপরিবর্তিত আছে। রিভিউয়ের সময় শুধু নিচের জিনিসগুলো **যোগ** করা হয়েছে:
- 
-- মোট **55টি Step**, মোট **798টি টপিক**, যার মধ্যে **373টি** 🆕 নতুন।
-- প্রতিটি টপিকের জন্য ক্লিক করলে খোলে এমন ব্যাখ্যা।
-- Phase 01-এ Cargo basics, `main` function ও comments-এর মতো একদম শুরুর বিষয়।
-- Phase 04-05-এ `anyhow`/`thiserror`, standard traits, custom iterator, `Weak`, `Cow`, doc tests।
-- Phase 06-এ `join!`, `select!`, `spawn_blocking`, `tokio::sync`, `Semaphore`, `rayon`।
-- Phase 07-এ `rustup`, `cargo audit`, `criterion`, flamegraph, typestate pattern।
-- Phase 08-এ OWASP, refresh token, OAuth2, `tower-http`, `sqlx-cli`, Docker multi-stage, observability।
-- Phase 09-এ Ed25519, BIP-39, delivery receipts, Double Ratchet, forward secrecy, runbook।
-- নতুন **Phase 10 (Bonus)**: দৈনন্দিন crate, gRPC, Redis ও message broker, crypto crate, WebAssembly, open source।
-- বাড়তি Learning Resources।
- 
----
- 
 <p align="center">Happy Learning, Happy Rusting! 🦀</p>
